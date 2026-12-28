@@ -390,6 +390,17 @@ body {
   background-color: #EFF6FF !important;
 }
 
+/* Obsidianのコールアウト内リストは既定の3chインデントとoverflow-xでズレ・横スクロールが出るため調整する */
+:is(.markdown-preview-view, .markdown-source-view.mod-cm6) .callout > .callout-content {
+  overflow-x: visible;
+}
+:is(.markdown-preview-view, .markdown-source-view.mod-cm6) .callout > .callout-content > ul > li {
+  margin-inline-start: 1.25em;
+}
+:is(.markdown-preview-view, .markdown-source-view.mod-cm6) .callout > .callout-content > ol > li {
+  margin-inline-start: 1.5em;
+}
+
 /* コールアウトの用途を表すLucideアイコン */
 /*
  * Lucide square-text: https://lucide.dev/icons/square-text
