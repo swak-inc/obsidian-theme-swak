@@ -1,5 +1,15 @@
 # Changelog / 変更履歴
 
+## 1.2.0
+
+- Redesign H2 as background-free deep-navy text with a 1.5px `#0B3D63` bottom rule (`#60A5FA` in dark mode) and tighten H2 top spacing back to standard heading spacing. / H2を背景なしの濃紺文字＋1.5px濃紺下線（ダークモードは`#60A5FA`）へ刷新し、上余白を標準間隔へ整えました。
+- Remove the H3 square badge and refine H3 (`1.15em`) and H4 (`1.05em`) sizes for cleaner hierarchy. / H3の四角アイコンを廃して記号なしの濃紺太字とし、H3（`1.15em`）・H4（`1.05em`）の文字サイズを引き締めました。
+- Switch tables to horizontal-rule-only styling with deep-navy top/header/bottom rules (`#0B3D63`) and soft slate-gray headers (`#F4F6F9`), and protect the first column minimum width. / テーブルを縦線なしの水平罫線スタイル（上下・見出し線は濃紺`#0B3D63`、薄グレーヘッダー`#F4F6F9`）へ刷新し、先頭列の最小幅を保護しました。
+- Fix Obsidian 1.16+ callout body indentation and callout list horizontal scrollbars. / Obsidian 1.16以降でコールアウト本文の左余白がずれる問題と、コールアウト内リストの不要な横スクロールを解消しました。
+- Improve dark-mode contrast for red-bold highlights (`==***...***==`) using opaque `#FDE68A` background and `#B91C1C` text. / ダークモードの最大強調（`==***...***==`）を不透明イエロー（`#FDE68A`）×濃赤（`#B91C1C`）へ変更し視認性を向上しました。
+- Prevent table header duplication across PDF page breaks and apply heading top margins across classless PDF block wrappers. / PDF書き出しで表ヘッダーが改ページ時に複製される現象を防ぎ、クラスなしdivラッパー越しでも見出し前余白が正しく効くようにしました。
+- Refresh README descriptions and screenshots to reflect the new design. / 新デザインに合わせてREADMEの説明文とスクリーンショットを更新しました。
+
 ## 1.1.5
 
 - Separate consecutive tables with paragraph spacing in Reading view and the VS Code preview. / 表が続く箇所に段落と同じ余白を入れました（閲覧モード・VS Codeプレビュー）。
