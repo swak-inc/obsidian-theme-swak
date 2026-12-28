@@ -394,10 +394,7 @@ body {
 :is(.markdown-preview-view, .markdown-source-view.mod-cm6) .callout > .callout-content {
   overflow-x: visible;
 }
-:is(.markdown-preview-view, .markdown-source-view.mod-cm6) .callout > .callout-content > ul > li {
-  margin-inline-start: 1.25em;
-}
-:is(.markdown-preview-view, .markdown-source-view.mod-cm6) .callout > .callout-content > ol > li {
+:is(.markdown-preview-view, .markdown-source-view.mod-cm6) .callout > .callout-content > :is(ul, ol) > li {
   margin-inline-start: 1.5em;
 }
 
