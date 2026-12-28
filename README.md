@@ -3,7 +3,7 @@
 [![GitHub release](https://img.shields.io/github/v/release/swak-inc/obsidian-theme-swak?style=flat-square&color=0E3A60)](https://github.com/swak-inc/obsidian-theme-swak/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](https://opensource.org/licenses/MIT)
 
-![Swak Theme Preview](./screenshot.png?v=1.1.0)
+![Swak Theme Preview](./screenshot.png?v=1.2.0)
 
 ---
 
@@ -23,10 +23,10 @@ Swakは、「シンプルイズベスト」に徹底してこだわった、ビ�
 
 **English**
 
-- **Executive Heading Architecture**: Solid deep navy banners (`#0B3D63`) for H1 chapter shifts, soft-blue filled containers (`#E6EFF7`) for H2 section boundaries, and distinctive rounded square badges (`■`) for H3 action points.
-- **High-Contrast Text Emphasis**: Bold statements, italicized parameters, code literals (`inline code`), and strikethroughs are balanced for immediate scanning without visual fatigue.
-- **Refined Callouts**: Subtle fills and clear borders distinguish supporting information. Tip uses the Lucide `lightbulb` icon; Danger uses `circle-alert`.
-- **Disciplined Business Tables**: Engineered specifically for cost comparisons, matrix evaluations, and project timelines with balanced padding and slate-gray headers.
+- **Executive Heading Architecture**: Solid deep navy banners (`#0B3D63`) for H1 chapter shifts, clean deep-navy bottom rules (`#0B3D63`) for H2 section boundaries, and symbol-free bold navy H3 subheadings for crisp hierarchy.
+- **High-Contrast Text Emphasis**: Bold statements, italicized parameters, code literals (`inline code`), strikethroughs, and high-contrast red-bold highlights (including opaque yellow `#FDE68A` × deep red `#B91C1C` in dark mode) stay readable without visual fatigue.
+- **Refined Callouts**: Subtle fills and even four-side borders distinguish supporting information without heavy left bars. Tip uses the Lucide `lightbulb` icon; Danger uses `circle-alert`.
+- **Disciplined Business Tables**: Horizontal-rule-only tables without vertical grid clutter, framed by deep navy top/header/bottom rules (`#0B3D63`) and a soft slate-gray header (`#F4F6F9`).
 - **Structured Lists and Quotes**: Bullets and numbers match the body text color. Compact nesting and neutral quote lines keep the spacing balanced around markers and text.
 - **Reading and Live Preview Alignment**: Heading spacing, lists, quotes, callouts, and embedded elements stay closely aligned while switching between reading and editing. Properties use one paragraph of space before the body in both modes; hidden YAML does not add a chapter gap.
 - **Readable Properties**: A subtle card, distinct labels, and body-size values make metadata easy to scan. Long descriptions remain fully visible.
@@ -35,10 +35,10 @@ Swakは、「シンプルイズベスト」に徹底してこだわった、ビ�
 
 **日本語**
 
-- **明瞭な見出し体系（H1・H2・H3）**: 重厚なネイビーの帯見出し（H1）、淡青のセクション区分（H2）、角丸スクエアバッジ（H3）により、長文でも論理構造が一目で把握できます。
-- **視認性に優れた文字強調**: 太字（**重要決定事項**）、斜体（*パラメータ*）、インラインコード（`DATABASE_URL`）、打ち消し線（~~旧要件~~）が端正に調和し、必要な情報を迷いなく識別できます。
-- **洗練されたコールアウト**: 淡い背景と明確な枠線で補足情報を整理。推奨（Tip）はLucideの `lightbulb`、危険（Danger）は `circle-alert` を使用します。
-- **実務志向の表組み**: 比較表や進捗表の可読性を極限まで高めたテーブルスタイリング。
+- **明瞭な見出し体系（H1・H2・H3）**: 濃紺の帯見出し（H1）、背景なし・濃紺下線のセクション見出し（H2）、記号なしの濃紺太字（H3）により、過剰な装飾を排しつつ論理構造を一目で把握できます。
+- **視認性に優れた文字強調**: 太字（**重要決定事項**）、斜体（*パラメータ*）、赤太字＋ハイライト（ダークモードでも視認性の高い不透明イエロー×濃赤）、インラインコード（`DATABASE_URL`）、打ち消し線（~~旧要件~~）が端正に調和します。
+- **洗練されたコールアウト**: 淡い背景と四辺均一の細い枠線で補足情報を整理（左側の太線を排除）。推奨（Tip）はLucideの `lightbulb`、危険（Danger）は `circle-alert` を使用します。
+- **実務志向の表組み**: 縦線を排した水平罫線のみのクリーンな表組み。濃紺の上下・見出し線（`#0B3D63`）と薄グレーヘッダー（`#F4F6F9`）で比較表・進捗表の可読性を高めます。
 - **整然としたリストと引用**: 箇条書きの点・数字を本文色に統一。コンパクトなネストとグレー系の引用線で、記号・線と文字の余白を整えます。
 - **閲覧・編集の見え方を統一**: リーディングビューとライブプレビューの見出し、リスト、引用、コールアウト、埋め込み要素の余白を近づけています。プロパティから本文までは両モードとも段落1つ分の間隔とし、非表示のYAMLに章間余白を加えません。
 - **読みやすいプロパティ**: 控えめな背景と枠、強弱をつけた項目名、本文サイズの値で情報を整理します。長い説明文も省略せず表示します。
@@ -78,7 +78,7 @@ Screen spacing separates chapters without adding manual blank lines. In PDF expo
 | Callout → H2–H6 | Same as after a paragraph or table | Keep with following content where possible |
 | Consecutive headings | Compact | Keep headings with following content where possible |
 
-See [1.1.5 release notes](./CHANGELOG.md).
+See [1.2.0 release notes](./CHANGELOG.md).
 
 **日本語**
 
@@ -93,7 +93,7 @@ See [1.1.5 release notes](./CHANGELOG.md).
 | コールアウト→H2〜H6 | 本文・テーブル後と同じ間隔 | 後続の内容と同じページになるよう調整 |
 | 見出しが続く箇所 | 通常の間隔 | 見出しがページ末尾に孤立しないよう調整 |
 
-[1.1.5の変更履歴](./CHANGELOG.md)。
+[1.2.0の変更履歴](./CHANGELOG.md)。
 
 #### Light / ライト
 
@@ -307,11 +307,11 @@ An implementation plan with a comparison table, recommendation and danger callou
 
 #### Light / ライト
 
-![English UI Sample - Light Mode](./assets/ui-sample-en-light.png?v=1.1.1)
+![English UI Sample - Light Mode](./assets/ui-sample-en-light.png?v=1.2.0)
 
 #### Dark / ダーク
 
-![English UI Sample - Dark Mode](./assets/ui-sample-en-dark.png?v=1.1.1)
+![English UI Sample - Dark Mode](./assets/ui-sample-en-dark.png?v=1.2.0)
 
 ---
 
@@ -327,11 +327,11 @@ The same document structure in Japanese, including red bold highlighting and com
 
 #### Light / ライト
 
-![Japanese UI Sample - Light Mode](./assets/ui-sample-ja-light.png?v=1.1.1)
+![Japanese UI Sample - Light Mode](./assets/ui-sample-ja-light.png?v=1.2.0)
 
 #### Dark / ダーク
 
-![Japanese UI Sample - Dark Mode](./assets/ui-sample-ja-dark.png?v=1.1.1)
+![Japanese UI Sample - Dark Mode](./assets/ui-sample-ja-dark.png?v=1.2.0)
 
 ### 3. Live Preview / ライブプレビュー
 
@@ -343,17 +343,17 @@ The Japanese sample in Live Preview. Spacing is aligned with Reading view; Markd
 
 日本語サンプルをライブプレビューで表示した例です。閲覧時に近い余白で編集できます。カーソル行のMarkdown記号や、一部のエディター固有要素には表示差が残ります。
 
-![Japanese UI Sample - Live Preview](./assets/ui-sample-ja-live-preview.png?v=1.1.1)
+![Japanese UI Sample - Live Preview](./assets/ui-sample-ja-live-preview.png?v=1.2.0)
 
 ### Screenshot Details / 撮影情報
 
 **English**
 
-Screenshots captured in Obsidian 1.14.5 at 14px body text, using the sample notes and UI reference above.
+Screenshots rendered with Swak theme 1.2.0 at 14px body text, using the sample notes and UI reference above.
 
 **日本語**
 
-上記の業務文書・UIリファレンスをObsidian 1.14.5・本文14pxで表示し、実画面を撮影しています。
+上記の業務文書・UIリファレンスにSwakテーマ 1.2.0 のスタイルを適用し、本文14pxで描画・撮影しています。
 
 ---
 
